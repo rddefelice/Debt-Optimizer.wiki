@@ -83,3 +83,6 @@ E. Core Engine (Background)
   Optimization algorithm runs locally and/or via Firebase Functions.
   Recalculates automatically after any loan change.
   Consolidation scanner compares user profiles against partner offers.
+
+Project Outline Document
+[[text](url)](https://emailsaintleo-my.sharepoint.com/:w:/g/personal/robert_defelice_saintleo_edu/IQA_npmAaLANRLvjLDX6LtULAVPL0bA7-UDoie7OwBFspu4?e=302vCy)
