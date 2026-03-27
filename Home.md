@@ -84,12 +84,15 @@ E. Core Engine (Background)
   Recalculates automatically after any loan change.
   Consolidation scanner compares user profiles against partner offers.
 
-<img width="360" height="640" alt="654304e7-1b89-42c5-95c4-024ff64f648c" src="https://github.com/user-attachments/assets/cd099857-25da-4240-87d1-27bb6fbac810" />
-<img width="360" height="640" alt="d12245cc-1680-458d-89dd-4f0d7fb22724" src="https://github.com/user-attachments/assets/0853f935-0f52-4483-9551-5d962f76a086" />
-<img width="360" height="640" alt="ddbe38c9-7af3-4cbe-b7fa-d2ebe8fc33e2" src="https://github.com/user-attachments/assets/c99f2d9c-8a06-4cc6-9ffa-1ac913b6ba5c" />
-<img width="360" height="640" alt="7f1d1c25-51d5-451d-8474-e1034cf8a9fc" src="https://github.com/user-attachments/assets/6eaafe16-fff9-443b-a52b-bfaaf9bece9b" />
-<img width="360" height="640" alt="9b515718-8498-4a39-a252-a9c186cdbbc0" src="https://github.com/user-attachments/assets/7ef4c601-ba9f-4cf2-a7f5-7bcd564b64b0" />
+<img width="360" height="640" alt="Login Screen" src="https://github.com/user-attachments/assets/ea64385c-5551-40f5-9691-caab0a4ddb58" />
 
+<img width="360" height="640" alt="Home Screen" src="https://github.com/user-attachments/assets/c8976592-37c1-4dff-96ad-c813788f60e6" />
+
+<img width="360" height="640" alt="Add Account Screen" src="https://github.com/user-attachments/assets/26ad9ec5-5c70-4245-adb1-245562058ef7" />
+
+<img width="360" height="640" alt="Offers Screen" src="https://github.com/user-attachments/assets/c7c0a590-d651-4ebd-a580-0655e3ed8ce6" />
+
+<img width="360" height="640" alt="Settings Screen" src="https://github.com/user-attachments/assets/ecfaeb37-d33c-443f-a439-59720ffe40ea" />
 
 Project Outline Document
 [[text](url)](https://emailsaintleo-my.sharepoint.com/:w:/g/personal/robert_defelice_saintleo_edu/IQA_npmAaLANRLvjLDX6LtULAVPL0bA7-UDoie7OwBFspu4?e=302vCy)
