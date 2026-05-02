@@ -73,9 +73,12 @@ E. Core Engine (Background)
   Consolidation scanner compares user profiles against partner offers.
 
 Wireframes:
+
+
 <img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/968e398d-a8bb-48ae-b416-15a89c1d3ef3" />
 <img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/538267b7-5790-47b5-a320-be65b30dcd5b" />
 <img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/ba5e0a87-a6b2-434e-8ad3-b18bf50f1f46" />
 <img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/1643c90d-cedd-4b86-a498-24519675b621" />
 <img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/ceb95b26-3fd7-4bf7-81f4-d88789938522" />
 
+[README](https://github.com/rddefelice/Debt-Optimizer/blob/main/README.md)
